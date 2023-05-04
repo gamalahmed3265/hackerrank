@@ -1,5 +1,6 @@
 #!/bin/python3
 
+import utils.session
 import math
 import os
 import random
